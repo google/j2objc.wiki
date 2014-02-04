@@ -1,4 +1,4 @@
-External [[make files|Using Make]] can be used with Xcode, using an External
+External [[make files|Using J2ObjC with Make]] can be used with Xcode, using an External
 Build System project template.  These files can be modified to take advantage
 of Xcode project settings, such as the build type and location, while still
 useful when used separately.
