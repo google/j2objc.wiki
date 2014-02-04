@@ -49,7 +49,7 @@ $ j2objcc -g -o test Test.m Foo.m Bar.m
 
 ## Frequently Asked Questions
 
-### When I run `j2objcc`, it complains that "Foundation/Foundation.h" isn't found.
+#### When I run `j2objcc`, it complains that "Foundation/Foundation.h" isn't found.
 
 If compilation fails because Foundation/Foundation.h isn't found, the problem
 is that the iOS SDK wasn't found (that's where that header is).
@@ -62,19 +62,19 @@ is that the iOS SDK wasn't found (that's where that header is).
 and iOS Simulator. 
 1. If that fails, delete the Xcode application and go to step 1.
 
-### What flags does `j2objcc` take?
+#### What flags does `j2objcc` take?
 
 The `j2objcc` script is just a wrapper around the Objective-C compiler, clang.
 Run `man cc` or `man clang` to list its options.
 
-### When compiling with `j2objcc`, my project's header (.h) files cannot be found.
+#### When compiling with `j2objcc`, my project's header (.h) files cannot be found.
 
 The compiler needs to know the directory where the translated files reside,
 using `-I <directory>`. So if the files were generated with `j2objc -d foo/bar ...`, 
 then the `j2objcc` command needs `-Ifoo/bar`. If no output directory was
 specified in the `j2objc` command, then `-I.` needs to be added.
 
-### How do I run on Windows or Linux?
+#### How do I run on Windows or Linux?
 
 J2ObjC is an iOS tool that is for development on Mac OS X. You cannot compile
 any translated code because it requires an OS X or iOS SDK from Apple, which
