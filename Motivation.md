@@ -1,4 +1,3 @@
-# Motivation
 ## The Problem
 
 J2ObjC started out of frustration; the frustration several development teams
