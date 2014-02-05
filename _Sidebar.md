@@ -4,7 +4,7 @@
  * [[Using Xcode|Using J2ObjC with Xcode]]
    * [[External Build|External Build Projects]]
     * [[Xcode Build Rule|Xcode Build Rules]]
-     * [[Jre Emulation Xcode|The JreEmulation project]]
+     * [[Jre Emulation Xcode|Adding the JreEmulation project to your Xcode project]]
  * [[Using Make|Using J2ObjC with Make]]
  * [[Using Eclipse|Using J2ObjC with Eclipse]]
  * [[Required Flags|Required Link Flags]]
