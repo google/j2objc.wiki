@@ -1,6 +1,6 @@
 * User's Guide
  * [[Motivation]]
- * [[How To Start|Getting Started]]
+ * [[Getting Started|Getting Started]]
  * [[Using Xcode|Using J2ObjC with Xcode]]
    * [[External Build Projects|External Build Projects]]
     * [[Xcode Build Rules|Xcode Build Rules]]
