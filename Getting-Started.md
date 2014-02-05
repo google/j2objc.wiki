@@ -1,5 +1,3 @@
-# Getting Started
-
 First, either:
 
 - Download the current distribution from the [Releases
