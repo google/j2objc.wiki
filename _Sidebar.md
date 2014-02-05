@@ -20,9 +20,9 @@
  * [[Reporting Issues]]
  * [[Building J2ObjC]]
 * **Reference Docs**
- * [[j2objc man page|J2ObjCMan]]
- * [[j2objcc man page|J2ObjCCMan]]
- * [[cycle_finder man page]]
+ * [[j2objc]]
+ * [[j2objcc]]
+ * [[cycle_finder]]
  * [[JRE Emulation Reference]]
  * [J2ObjC Annotations](API)
    * [[Autorelease Pool]]
