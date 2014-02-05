@@ -1,4 +1,4 @@
-* User's Guide
+* **User's Guide**
  * [[Motivation]]
  * [[Getting Started]]
  * [[Using J2ObjC with Xcode]]
@@ -19,7 +19,7 @@
  * [[FAQ]]
  * [[Reporting Issues]]
  * [[Building J2ObjC]]
-* Reference Docs
+* **Reference Docs**
  * [[j2objc man page|J2ObjCMan]]
  * [[j2objcc man page|J2ObjCCMan]]
  * [[cycle_finder man page]]
