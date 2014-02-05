@@ -25,32 +25,34 @@ Here's an example, where the variables being set (such as BUILD_DIR) can be
 whatever name you want, while the conditionals use the environment variables
 Xcode set:
 
-    ifdef CONFIGURATION_BUILD_DIR
-    # In Xcode build
-    BUILD_DIR = $(CONFIGURATION_BUILD_DIR)/build
-    ARCHFLAGS = $(ARCHS:%=-arch %)
-    SDKFLAGS = -isysroot $(SDKROOT)
-    else
-    # In command-line build
-    BUILD_DIR = $(HOME)/build
-    ARCHFLAGS =
-    SDKFLAGS =
-    endif
-    
-    ifdef OPTIMIZATION_LEVEL
-    DEBUGFLAGS := $(DEBUGFLAGS) -O$(OPTIMIZATION_LEVEL)
-    endif
-    
-    ifdef OTHER_CFLAGS
-    DEBUGFLAGS := $(DEBUGFLAGS) $(OTHER_CFLAGS)
-    endif
-    
-    # Workaround for iPhoneSimulator SDK's gcc bug
-    ifdef EFFECTIVE_PLATFORM_NAME
-    ifneq ($(EFFECTIVE_PLATFORM_NAME), -iphonesimulator)
-    WARNINGS := $(WARNINGS) -Wreturn-type
-    endif
-    endif
-    
-    J2OBJCC_FLAGS = -ObjC $(WARNINGS) $(SDKFLAGS) $(ARCHFLAGS) $(DEBUGFLAGS)
-    J2OBJCC = $(J2OBJC_DIST)/j2objcc $(J2OBJCC_FLAGS)
+```make
+ifdef CONFIGURATION_BUILD_DIR
+# In Xcode build
+BUILD_DIR = $(CONFIGURATION_BUILD_DIR)/build
+ARCHFLAGS = $(ARCHS:%=-arch %)
+SDKFLAGS = -isysroot $(SDKROOT)
+else
+# In command-line build
+BUILD_DIR = $(HOME)/build
+ARCHFLAGS =
+SDKFLAGS =
+endif
+
+ifdef OPTIMIZATION_LEVEL
+DEBUGFLAGS := $(DEBUGFLAGS) -O$(OPTIMIZATION_LEVEL)
+endif
+
+ifdef OTHER_CFLAGS
+DEBUGFLAGS := $(DEBUGFLAGS) $(OTHER_CFLAGS)
+endif
+
+# Workaround for iPhoneSimulator SDK's gcc bug
+ifdef EFFECTIVE_PLATFORM_NAME
+ifneq ($(EFFECTIVE_PLATFORM_NAME), -iphonesimulator)
+WARNINGS := $(WARNINGS) -Wreturn-type
+endif
+endif
+
+J2OBJCC_FLAGS = -ObjC $(WARNINGS) $(SDKFLAGS) $(ARCHFLAGS) $(DEBUGFLAGS)
+J2OBJCC = $(J2OBJC_DIST)/j2objcc $(J2OBJCC_FLAGS)
+```
