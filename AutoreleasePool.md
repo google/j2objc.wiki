@@ -1,7 +1,6 @@
 #### com.google.j2objc.annotations ####
 ## Annotation Type AutoreleasePool
 
-----
 ````
 @Target(value={METHOD,LOCAL_VARIABLE})
 @Retention(value=CLASS)
