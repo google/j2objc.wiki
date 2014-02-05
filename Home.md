@@ -1,4 +1,4 @@
-## The Problem
+## The Motivation behind J2ObjC
 
 J2ObjC started out of frustration; the frustration several development teams
 had of trying to quickly iterate their web and mobile products without them
