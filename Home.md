@@ -1,1 +1,0 @@
-Welcome to the j2objc wiki! It's currently being transferred from its home at https://code.google.com/p/j2objc/wiki/Motivation, so pages may be missing.
