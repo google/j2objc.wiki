@@ -1,9 +1,9 @@
 * User's Guide
  * [[Motivation]]
- * [[Getting Started|Getting Started]]
+ * [[Getting Started]]
  * [[Using Xcode|Using J2ObjC with Xcode]]
-   * [[External Build Projects|External Build Projects]]
-    * [[Xcode Build Rules|Xcode Build Rules]]
+   * [[External Build Projects]]
+    * [[Xcode Build Rules]]
      * [[The JreEmulation Project|Adding the JreEmulation project to your Xcode project]]
  * [[Using Make|Using J2ObjC with Make]]
  * [[Using Eclipse|Using J2ObjC with Eclipse]]
