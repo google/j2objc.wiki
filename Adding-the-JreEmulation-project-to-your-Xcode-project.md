@@ -1,5 +1,3 @@
-## Adding the JreEmulation project to your Xcode project
-
 J2ObjC's JRE emulation library can be built using Xcode, and can be included as a sub-project in your Xcode projects.  This allows you to control the settings used to build that library so it can best be used by your projects.
 
 ### Download the Source Code
