@@ -7,43 +7,43 @@ To Build|build it]].
 
 To translate a Java source file (Hello.java, for example):
 
-````
-$ cat Hello.java
+```java
 public class Hello {
   public static void main(String[] args) {
     System.out.println("hello, world");
   }
 }
+```
+````
 $ j2objc Hello.java
-
 translating Hello.java
 Translated 1 file: 0 errors, 0 warnings
 ````
 
 To compile the translated file:
 
-````
+```bash
 $ j2objcc -c Hello.m
-````
+```
 
 j2objcc is a wrapper script that invokes your C compiler (normally clang, aka [LLVM,
 Apple's C/C++/Objective-C
 compiler](http://developer.apple.com/library/mac/#documentation/CompilerTools/Conceptual/LLVMCompilerOverview/_index.html)).
 To build the executable:
 
-````
+```bash
 $ j2objcc -o hello Hello.o
 $ ./hello Hello
 hello, world
-````
+```
 
 j2obcc is a wrapper script that adds the JRE emulation library's include and
 library paths to whatever options you specify for the Objective-C compiler.
 For example, to translate and build multiple sources with debugging symbols:
 
-````
+```bash
 $ j2objcc -g -o test Test.m Foo.m Bar.m
-````
+```
 
 ## Frequently Asked Questions
 
