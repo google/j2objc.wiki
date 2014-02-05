@@ -9,28 +9,28 @@ Java uses packages to define namespaces, while Objective-C doesn't have packages
 ### Parameter names
 
 Java differentiates overloaded methods by their argument types, while Objective-C uses argument names.  J2ObjC therefore creates argument names from their types.  For example, here is how an object is inserted  into the beginning of an `ArrayList`, and how that list is then added to another list:
-````
+```obj-c
 [someList addWithInt:0 withId:object];
 [otherList addAllWithJavaUtilCollection:somelist];
-````
+```
 
 Each argument name consists of "with" plus its type.  This is a bit ugly ([issue 23](https://code.google.com/p/j2objc/issues/detail?id=23)), but ensures that the same method is always invoked in Objective-C as it was with Java.
 
 ### Header names
 
 Header files do not have their names mapped, however, but instead have the Java source file path ending with ".h" instead of ".java".  This makes supporting tools like Xcode and Make much easier, but can be a little confusing at first, since:
-```
+```obj-c
 #import "java/util/Date.h"
-````
+```
 declares the `JavaUtilDate` class, not `Date`.
 
 ### Using translated classes
 
 Other than the odd names (which can be simplified with [[package prefixes|Package Prefixes]]), translated classes are used like any other Objective-C class:
-````
+```obj-c
 #import "java/util/BitSet.h"
 ...
   JavaUtilBitSet *bitset = [[JavaUtilBitSet alloc] init];
   [bitset setWithInt:10 withBOOL:YES];
   BOOL b = [bitset getWithInt:10];
-````
+```
