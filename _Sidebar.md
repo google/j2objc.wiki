@@ -1,5 +1,5 @@
 * **User's Guide**
- * [[Motivation]]
+ * [[Home]]
  * [[Getting Started]]
  * [[Using J2ObjC with Xcode]]
    * [[External Build Projects]]
