@@ -37,4 +37,3 @@
 * **Design Docs**
  * [[Design Overview]]
  * [[Java Conversions]]
- * [[Translation Phases]]
