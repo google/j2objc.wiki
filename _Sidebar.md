@@ -30,23 +30,10 @@
      * [[ObjectiveCName]]
       * [[Weak]]
       * [[WeakOuter]]
-* **Design Docs**
- * [[Design Overview]]
- * [[Java Conversions]]
- * **Translation Phases**
-   * [[Rewriter]]
-    * [[Autoboxer]]
-     * [[Anonymous Class Converter]]
-      * [[Inner Class Extractor]]
-       * [[Initialization Normalizer]]
-        * [[Unsequenced Expression Rewriter]]
-         * [[ComplexExpressionExtractor]]
-          * [[Nil Check Resolver]]
-           * [[IOS Type Converter]]
-            * [[IOS Method Mapper]]
-             * [[Static Variable Rewriter]]
-             * [[Destructor Generator]]
 * **Community**
  * [[20% Project Ideas]]
  * [How to Contribute](https://github.com/google/j2objc/blob/master/CONTRIBUTING.md)
-* [[Projects that use J2ObjC]]
+* [[Projects that use J2ObjC]]* **Design Docs**
+ * [[Design Overview]]
+ * [[Java Conversions]]
+ * [[Translation Phases]]
