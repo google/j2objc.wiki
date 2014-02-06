@@ -24,11 +24,11 @@
  * [[j2objcc]]
  * [[cycle_finder]]
  * [[JRE Emulation Reference]]
- * [J2ObjC Annotations](API)
-   * [[AutoreleasePool]]
-   * [[LoopTranslation]]
-   * [[ObjectiveCName]]
-   * [[Weak]]
+ * J2ObjC Annotations
+  * [[AutoreleasePool]]
+  * [[LoopTranslation]]
+  * [[ObjectiveCName]]
+  * [[Weak]]
   * [[WeakOuter]]
 * **Design Docs**
  * [[Design Overview]]
