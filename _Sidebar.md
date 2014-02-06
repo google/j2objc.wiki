@@ -30,3 +30,7 @@
      * [[ObjectiveCName]]
       * [[Weak]]
       * [[WeakOuter]]
+* **Community**
+ * [[20% Project Ideas]]
+ * [How to Contribute](https://raw.github.com/google/j2objc/master/CONTRIBUTING.md)
+* [[Projects that use J2ObjC]]
