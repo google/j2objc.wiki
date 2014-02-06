@@ -2,8 +2,7 @@ First, either:
 
 - Download the current distribution from the [Releases
 section](https://github.com/google/j2objc/releases) and unzip it, or
-- Get the [source](https://github.com/google/j2objc/archive/master.zip) and [[How
-To Build|build it]].
+- Get the [source](https://github.com/google/j2objc/archive/master.zip) and [[build it|Building-J2ObjC]].
 
 To translate a Java source file (Hello.java, for example):
 
