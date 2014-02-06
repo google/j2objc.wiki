@@ -24,7 +24,7 @@
  * [[j2objcc]]
  * [[cycle_finder]]
  * [[JRE Emulation Reference]]
- * J2ObjC Annotations
+ * **J2ObjC Annotations**
    * [[AutoreleasePool]]
     * [[LoopTranslation]]
      * [[ObjectiveCName]]
@@ -33,19 +33,19 @@
 * **Design Docs**
  * [[Design Overview]]
  * [[Java Conversions]]
- * Translation Phases
-  * [[Rewriter]]
-  * [[Autoboxer]]
-  * [[Anonymous Class Converter]]
-  * [[Inner Class Extractor]]
-  * [[Initialization Normalizer]]
-  * [[Unsequenced Expression Rewriter]]
-  * [[ComplexExpressionExtractor]]
-  * [[Nil Check Resolver]]
-  * [[IOS Type Converter]]
-  * [[IOS Method Mapper]]
-  * [[Static Variable Rewriter]]
-  * [[Destructor Generator]]
+ * **Translation Phases**
+   * [[Rewriter]]
+    * [[Autoboxer]]
+     * [[Anonymous Class Converter]]
+      * [[Inner Class Extractor]]
+       * [[Initialization Normalizer]]
+        * [[Unsequenced Expression Rewriter]]
+         * [[ComplexExpressionExtractor]]
+          * [[Nil Check Resolver]]
+           * [[IOS Type Converter]]
+            * [[IOS Method Mapper]]
+             * [[Static Variable Rewriter]]
+             * [[Destructor Generator]]
 * **Community**
  * [[20% Project Ideas]]
  * [How to Contribute](https://github.com/google/j2objc/blob/master/CONTRIBUTING.md)
