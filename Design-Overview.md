@@ -10,12 +10,12 @@ J2ObjC currently uses the following translation steps before output file generat
 
 - [[Rewriter]]: rewrites Java code that doesn't have an Objective-C equivalent, such as static variables.
 - [[Autoboxer]]: adds code to box numeric primitive values, and unbox numeric wrapper classes.
-- [[Ios Type Converter|IOS Type Converter]]: converts types that are directly mapped from Java to Foundation classes.
-- [[Ios Method Converter|IOS Method Converter]]: maps method declarations and invocations to equivalent Foundation class methods.
-- [[Initialization Normalizer|Initialization Normalizer]]: moves initializer statements into constructors and class initialization methods.
-- [[Anonymous Class Converter|Anonymous Class Converter]]: modifies anonymous classes to be inner classes, which includes fields for the final variables referenced by that class.
-- [[Inner Class Converter|Inner Class Converter]]: pulls inner classes out to be top-level classes in the same compilation unit.
-- [[Destructor Generator|Destructor Generator]]: adds dealloc or finalize methods, depending on GC option selected.
+- [[iOS Type Converter|IOS Type Converter]]: converts types that are directly mapped from Java to Foundation classes.
+- [[iOS Method Converter|IOS Method Converter]]: maps method declarations and invocations to equivalent Foundation class methods.
+- [[Initialization Normalizer]]: moves initializer statements into constructors and class initialization methods.
+- [[Anonymous Class Converter]]: modifies anonymous classes to be inner classes, which includes fields for the final variables referenced by that class.
+- [[Inner Class Converter]]: pulls inner classes out to be top-level classes in the same compilation unit.
+- [[Destructor Generator]]: adds dealloc or finalize methods, depending on GC option selected.
 - ComplexExpressionExtractor: breaks up deeply nested expressions such as chained method calls.
 - NilCheckResolver: adds nil_chk calls wherever an expression is dereferenced.
  
