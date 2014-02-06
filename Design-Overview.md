@@ -16,8 +16,8 @@ J2ObjC currently uses the following translation steps before output file generat
 - [[Anonymous Class Converter]]: modifies anonymous classes to be inner classes, which includes fields for the final variables referenced by that class.
 - [[Inner Class Converter]]: pulls inner classes out to be top-level classes in the same compilation unit.
 - [[Destructor Generator]]: adds dealloc or finalize methods, depending on GC option selected.
-- ComplexExpressionExtractor: breaks up deeply nested expressions such as chained method calls.
-- NilCheckResolver: adds nil_chk calls wherever an expression is dereferenced.
+- Complex Expression Extractor: breaks up deeply nested expressions such as chained method calls.
+- Nil Check Resolver: adds nil_chk calls wherever an expression is dereferenced.
  
 ### Generation
 
