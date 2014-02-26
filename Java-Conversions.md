@@ -41,5 +41,3 @@ Here is a map of what J2ObjC translates from Java to Objective-C:
   <tr><td></td><td></td></tr>
   <tr><td>JUnit tests</td><td>[[JUnit translation|JUnit-Translation]]</td></tr>
 </table>
-
-[[https://code.google.com/a/google.com/p/j2objc/ Back]]
