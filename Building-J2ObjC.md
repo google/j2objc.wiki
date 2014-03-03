@@ -2,6 +2,9 @@
 
 - Apple Mac OS X system
 - Latest version of [Xcode](https://developer.apple.com/xcode/index.php)
+- Apache Maven
+
+Note: Maven is no longer distributed with Xcode's command-line tools. Here is [a well-written installation guide by Pankaj Kumar](http://www.journaldev.com/2348/how-to-install-maven-on-mac-os-x-mavericks-10-9).
 
 ### Building J2ObjC
 
