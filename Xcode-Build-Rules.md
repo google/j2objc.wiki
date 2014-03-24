@@ -1,4 +1,3 @@
-
 Most Xcode project types support build rules, which allow developers to modify
 how existing file types are built, and to define how new file types are built.
 The J2ObjC scripts are intentionally designed to plug into build systems like Xcode.
@@ -40,8 +39,7 @@ substitute your J2ObjC's distribution directory for *$distribution-path*):
 1. In Header Search Paths, add `$distribution-path/include`,
 then add `${DERIVED_FILES_DIR}`.
 1. In Library Search Paths, add `$distribution-path/lib`.
-1. In Other Linker Flags, add `-ljre_emul -ObjC -force_load 
-$distribution-path/lib/libjre_emul.a`.  (jre_emul is J2ObjC's 
+1. In Other Linker Flags, add `-ljre_emul`.  (jre_emul is J2ObjC's 
 JRE emulation library).
 
 Next, add the Java source files to the project.  When the project is built, 
