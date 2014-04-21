@@ -1,9 +1,3 @@
-```
-Hemanta's account appears to have been suspended, so the J2ObjC Eclipse Plugin is no
-longer supported. The plugin's project site is still available, but should only be
-used by developers comfortable with building and installing Eclipse plug-ins.
-```
-
 Hemanta Sapkota has developed an 
 [Eclipse plug-in](https://github.com/hemantasapkota/j2objc-eclipse-plugin)
 that adds support for J2ObjC development.  From the project's site:
@@ -19,6 +13,7 @@ J2ObjC Eclipse Plugin also requires a Mac OS X system.
 
 ### Links
 
+- [Installation and Usage instructions](http://hsapkota.com.au/index.php/projects/20-j2objc-eclipse-plugin-howto)
 - [Project site with source code](https://github.com/hemantasapkota/j2objc-eclipse-plugin)
 - [Eclipse Indigo Update site](http://j2objc-updatesite.hsapkota.com.au/3.7/)
 - [Eclipse Juno Update site](http://j2objc-updatesite.hsapkota.com.au/4.2/)
