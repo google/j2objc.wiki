@@ -13,7 +13,7 @@ $ ${J2OBJC_HOME}/j2objc -classpath ${J2OBJC_HOME}/lib/junit.jar MyUnitTest.java
 
 Link with the `libjunit.a` library in the J2ObjC distribution's `lib/` directory, using the compiler's `-l` flag:
 ````
-$ ${J2OBJC_HOME}/j2objcc -o mytest -ljunit MyUnitTest.m
+$ ${J2OBJC_HOME}/j2objcc -ObjC -o mytest -ljunit MyUnitTest.m
 ````
 
 ## Running Tests
