@@ -35,8 +35,12 @@
  </td></tr>
 
  <tr><td>
- <img src="http://a3.mzstatic.com/us/r30/Purple4/v4/67/3d/d7/673dd723-6b4b-48ec-66cf-da040d1be1c5/mzl.wfodjglz.175x175-75.jpg" width="48" height="48">&nbsp;<b><a href="https://itunes.apple.com/us/app/word-fit-puzzle-+/id678426772?mt=8">Word&nbsp;Fit&nbsp;Puzzle&nbsp;+</a></b>
+ <img src="http://a2.mzstatic.com/us/r30/Purple4/v4/89/3e/07/893e07c8-1d3b-394c-62eb-eb41794ab2f9/mzl.dfyamzlh.175x175-75.jpg" width="48" height="48">&nbsp;<b><a href="https://itunes.apple.com/us/app/with-wifi/id741277613?ls=1&mt=8">With WIFI</a></b>&nbsp;&nbsp;<a href="http://www.withwifi.com/">www.withwifi.com</a>
  </td><td>
+ <img src="http://a3.mzstatic.com/us/r30/Purple4/v4/67/3d/d7/673dd723-6b4b-48ec-66cf-da040d1be1c5/mzl.wfodjglz.175x175-75.jpg" width="48" height="48">&nbsp;<b><a href="https://itunes.apple.com/us/app/word-fit-puzzle-+/id678426772?mt=8">Word&nbsp;Fit&nbsp;Puzzle&nbsp;+</a></b>
+ </td></tr>
+
+ <tr><td>
  <img src="http://a1.mzstatic.com/us/r30/Purple2/v4/22/1f/f2/221ff26d-4630-71f6-9457-b448b30492d7/mzl.aptusiqe.175x175-75.jpg" width="48" height="48">&nbsp;<b><a href="https://itunes.apple.com/us/app/word-search-ultimate/id643964085?mt=8">Word&nbsp;Search&nbsp;Ultimate</a></b>
  </td></tr>
 </table>
