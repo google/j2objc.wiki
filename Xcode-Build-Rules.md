@@ -2,6 +2,9 @@ Most Xcode project types support build rules, which allow developers to modify
 how existing file types are built, and to define how new file types are built.
 The J2ObjC scripts are intentionally designed to plug into build systems like Xcode.
 
+>The [j2objc-sample-reversi project](https://github.com/tomball/j2objc-sample-reversi) is
+>an example of how to add Java sources to a simple iOS game.
+
 ## Adding a J2ObjC Build Rule
 
 1. Determine the root directory of your Java source files, which we'll call 
