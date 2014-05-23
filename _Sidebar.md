@@ -9,6 +9,7 @@
  * [[Using J2ObjC with Eclipse]]
  * [[Required Link Flags]]
  * [[Reading Generated Sources]]
+ * [[Changing Method Names]]
  * [[Writing Native Methods]]
  * [[Translating JUnit Tests]]
  * [[Memory Management]]
