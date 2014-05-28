@@ -1,11 +1,3 @@
-### How is garbage collection handled?
-
-See [[Memory Management|Memory Management]].  We continue to refine generated code to improve how memory is managed, using Xcode's leak detection and profiling tools.  We encourage projects using J2ObjC to also monitor performance and leak detection (as all iOS projects should), and to report any issues found.
-
-### How can the translated code size be reduced?  What can speed up translation? =
-
-See [[Dead Code Eliminator|Dead Code Elimination]].
-
 ### I'm having problems building with Xcode
 
 See [Debugging Build Problems](Xcode-Build-Rules#wiki-debugging-build-problems).
@@ -13,6 +5,14 @@ See [Debugging Build Problems](Xcode-Build-Rules#wiki-debugging-build-problems).
 ### I'm having problems using j2objc on the command-line
 
 The fastest way to come up with a command-line for j2objc is to start with javac, specifying the classpath (optional), sourcepath (optional), output directory, and list of source files. Once that compiles successfully, substitute "j2objc" for "javac", and add any j2objc-specific flags. The reason this works is that j2objc uses a Java compiler as it's front-end, and so uses the same arguments as the compiler. Remember: if it doesn't compile, it can't be translated!
+
+### How is garbage collection handled?
+
+See [[Memory Management|Memory Management]].  We continue to refine generated code to improve how memory is managed, using Xcode's leak detection and profiling tools.  We encourage projects using J2ObjC to also monitor performance and leak detection (as all iOS projects should), and to report any issues found.
+
+### How can the translated code size be reduced?  What can speed up translation? =
+
+See [[Dead Code Eliminator|Dead Code Elimination]].
 
 ### How does j2objc handle imports inside of .java files?
 
