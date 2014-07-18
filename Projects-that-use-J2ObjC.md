@@ -58,3 +58,4 @@
 ### Open Source Projects
 
 - **[[GDJson|https://github.com/goodow/realtime-json]]**: Minimalistic JSON library for Java/Android/iOS/GWT/J2ObjC
+- **[[realtime-store|https://github.com/goodow/realtime-store]]**: Google Docs–style collaboration via the use of operational transforms
