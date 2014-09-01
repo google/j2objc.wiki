@@ -22,7 +22,7 @@ Another memory management method is [garbage collection](http://developer.apple.
 
 ## Weak References
 
-J2ObjC supports the `WeakReference` class, so Java code that uses it will work the same way when translated.  Fields can also be annotated with `com.google.devtools.j2objc.Weak`, which the transpiler uses to generate fields that follow Objective-C weak reference semantics.  When using reference counting, this means that the field is not retained when initialized, and it is autoreleased when the containing instance is released.  With ARC, weak fields are marked with the `__weak` annotation, and the related properties are declared weak.
+J2ObjC supports the `WeakReference` class, so Java code that uses it will work the same way when translated.  Fields can also be annotated with [com.google.devtools.j2objc.Weak](Weak), which the transpiler uses to generate fields that follow Objective-C weak reference semantics.  When using reference counting, this means that the field is not retained when initialized, and it is autoreleased when the containing instance is released.  With ARC, weak fields are marked with the `__weak` annotation, and the related properties are declared weak.
 
 In some cases, an inner class instance gets in a reference cycle with its outer instance.  Here, a `com.google.devtools.j2objc.WeakOuter` annotation is used to mark the inner class, so the reference to the outer class is treated as described above.  Other fields in the inner class are not affected by this annotation.
 
