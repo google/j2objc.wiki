@@ -13,7 +13,6 @@ J2ObjC Eclipse Plugin also requires a Mac OS X system.
 
 ### Links
 
-- [Installation and Usage instructions](http://hsapkota.com.au/index.php/projects/20-j2objc-eclipse-plugin-howto)
+- [Installation and Usage instructions](http://hemantasapkota.github.io/posts/j2objc-eclipse-plugin/)
 - [Project site with source code](https://github.com/hemantasapkota/j2objc-eclipse-plugin)
-- [Eclipse Indigo Update site](http://j2objc-updatesite.hsapkota.com.au/3.7/)
-- [Eclipse Juno Update site](http://j2objc-updatesite.hsapkota.com.au/4.2/)
+- [Eclipse Juno/Indigo/Luna Update site](https://raw.github.com/hemantasapkota/j2objc-eclipse-plugin/master/update_site)
