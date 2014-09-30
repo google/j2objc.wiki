@@ -1,7 +1,7 @@
 #### com.google.j2objc.annotations
 ## Annotation Type ObjectiveCName
 ````
-@Target(ElementType.TYPE)
+@Target({ ElementType.TYPE, ElementType.METHOD, ElementType.CONSTRUCTOR })
 @Retention(RetentionPolicy.CLASS)
 public @interface ObjectiveCName {
 
@@ -10,4 +10,4 @@ public @interface ObjectiveCName {
    */
   public String value();
 ````
-Annotation that specifies what the Objective-C class or protocol name should be when translated.
+Annotation that specifies what the Objective-C class, protocol, method or constructor name should be when translated.
