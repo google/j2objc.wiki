@@ -1,6 +1,18 @@
 ### Google Apps
 
- <img src="http://a5.mzstatic.com/us/r30/Purple/v4/a9/75/b9/a975b9bb-0f16-70ae-8f6b-bc559eeaf9fc/mzl.rovonlgb.175x175-75.jpg" width="48" height="48"> **[Google Drive](https://itunes.apple.com/us/app/google-drive/id507874739?mt=8)**
+<table>
+ <tr><td>
+ <img src="http://a4.mzstatic.com/us/r30/Purple1/v4/b3/6f/cc/b36fcc3e-9f18-4f2a-d8a1-34e006f03ea2/mzl.xgotgpmb.175x175-75.jpg" width="48" height="48">&nbsp;<b><a href="https://itunes.apple.com/app/id905060486">Inbox</a></b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+ </td>
+
+ <td>
+ <img src="http://a5.mzstatic.com/us/r30/Purple/v4/a9/75/b9/a975b9bb-0f16-70ae-8f6b-bc559eeaf9fc/mzl.rovonlgb.175x175-75.jpg" width="48" height="48">&nbsp;<b><a href="https://itunes.apple.com/us/app/google-drive/id507874739?mt=8">Google&nbsp;Drive</a></b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+ </td></tr>
+
+ <tr><td>
+ <img src="http://a2.mzstatic.com/us/r30/Purple3/v4/e4/ef/17/e4ef1745-23bb-3090-2260-50287aefa0f0/mzl.vxjekxvy.175x175-75.jpg" width="48" height="48">&nbsp;<b><a href="https://itunes.apple.com/us/app/google-sheets/id842849113?mt=8">Google&nbsp;Sheets</a></b>
+ </td></tr>
+</table>
 
 ### App Store Apps
 
