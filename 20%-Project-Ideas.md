@@ -6,6 +6,7 @@ While J2ObjC is quickly maturing, there is still more features developers would 
 
 ### Other Libraries
 
+- **[JOGL (Java for OpenGL)](https://github.com/sgothel/jogl)**: The JOGL project already has a [macosx port](https://github.com/sgothel/jogl/tree/master/src/jogl/native/macosx). The OSX-specific code is small, so it should be feasible to port it to iOS using j2objc, especially since it's actively used on Android.
 - **[JSON](http://json.org/)**: there are several JSON libraries in Java, so picking one that is fast, small, and aligns well with iOS would be useful.
 
 - **[Apache HttpCore](http://hc.apache.org/httpcomponents-core-ga/)**, **[Apache HttpClient](http://hc.apache.org/httpcomponents-client-ga/)**
