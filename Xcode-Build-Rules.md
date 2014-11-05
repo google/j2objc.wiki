@@ -52,6 +52,7 @@ Finally, select the Build Phases tab, open the Link phase and add:
 
 1. The libz.dylib library, needed to support java.util.zip.
 1. The Security Framework, to support secure hash generation.
+1. The icucore library, needed to support java.text.
 
 ## Debugging Build Problems
 
