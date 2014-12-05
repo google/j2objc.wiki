@@ -1,12 +1,15 @@
 * **User's Guide**
  * [[Home]]
  * [[Getting Started]]
+* **Build Integration**
  * [[Using J2ObjC with Xcode]]
  * [[External Build Projects]]
   * [[Xcode Build Rules]]
   * [[The JreEmulation Project|Adding the JreEmulation project to your Xcode project]]
  * [[Using J2ObjC with Make]]
  * [[Using J2ObjC with Eclipse]]
+ * [[Using J2ObjC with Gradle]]
+* **Developing with J2ObjC**
  * [[Required Link Flags]]
  * [[Reading Generated Sources]]
  * [[Changing Method Names]]
