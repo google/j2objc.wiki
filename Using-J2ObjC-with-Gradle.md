@@ -2,7 +2,7 @@
 
 List of commands in sequence. 
 
- 1. test - build and verify all Java unit tests (adapted from the [Gradle Java plugin](http://www.gradle.org/docs/current/userguide/java_plugin.html))
+ 1. test - compile and run all Java unit tests (from standard [Gradle Java plugin](http://www.gradle.org/docs/current/userguide/java_plugin.html))
  1. j2objcTranslate - translate all Java sources to Objective-C
  1. j2objcCompile - compile all the translated code to a 'testrunner' binary
  1. j2objcTest - run all the unit tests using 'testrunner'
