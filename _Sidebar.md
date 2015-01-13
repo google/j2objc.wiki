@@ -17,7 +17,6 @@
  * [[Translating JUnit Tests]]
  * [[Memory Management]]
   * [[Cycle Finder Tool]]
-  * [[MemDebug Tool]]
  * [[Dead Code Elimination]]
  * [[Package Prefixes]]
  * [[FAQ]]
