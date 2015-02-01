@@ -49,10 +49,10 @@ This C function can be invoked from any native methods that are declared after t
 
 Different delimiters were chosen so that in the next J2ObjC release, GWT JSNI comments will be ignored (previously the same delimiters were used as GWT).  This means that a single Java source can have native methods that have Objective-C, GWT, and Android (via [JNI](http://developer.android.com/guide/practices/jni.html)) implementations:
 ```java
-  public static native long currentTimeMillis() /*-{  // left-brace for JavaScript
-    return (new Date()).getTime();
-  }-*/ /*-[                                           // left-bracket for Objective-C
-    return (long long) ([[NSDate date] timeIntervalSince1970] * 1000);
+  static native void log(String text) /*-{  // left-brace for JavaScript
+    console.log(text);
+  }-*/ /*-[                                 // left-bracket for Objective-C
+     NSLog(@"%@", text); 
   ]-*/;
 ```
 ### J2ObjC and Android
