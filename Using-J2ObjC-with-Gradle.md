@@ -1,4 +1,4 @@
-[Bruno Bowden](https://gist.github.com/brunobowden) has developed a [Gradle plugin for J2ObjC development](https://gist.github.com/brunobowden/58d6e311ab96760fc371). It works best with Android Studio, which uses Gradle as its default build system. This plugin is well-documented, so be sure to read its comments on setup and contributing patches.
+[Bruno Bowden](https://gist.github.com/brunobowden) has developed a [Gradle plugin for J2ObjC development](https://github.com/brunobowden/j2objc-gradle). It works best with Android Studio, which uses Gradle as its default build system. This plugin is well-documented, so be sure to read its comments on setup and contributing patches.
 
 List of commands in sequence. 
 
