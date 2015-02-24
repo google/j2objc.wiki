@@ -39,7 +39,7 @@ When you are finished, the settings panel should look something like this:<p>
 Select the Build Settings tab, and make the following changes (again, 
 substitute your J2ObjC's distribution directory for *$distribution-path*):
 
-1. In Header Search Paths, add `$distribution-path/include`,
+1. In User Header Search Paths, add `$distribution-path/include`,
 then add `${DERIVED_FILES_DIR}`.
 1. In Library Search Paths, add `$distribution-path/lib`.
 1. In Other Linker Flags, add `-ljre_emul`.  (jre_emul is J2ObjC's 
