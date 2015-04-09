@@ -22,6 +22,7 @@
  * [[FAQ]]
  * [[Reporting Issues]]
  * [[Building J2ObjC]]
+ * [[Using Protocol Buffers]]
 * **Reference Docs**
  * [[j2objc]]
  * [[j2objcc]]
