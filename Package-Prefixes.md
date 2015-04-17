@@ -32,4 +32,4 @@ $ j2objc --prefixes prefixes.properties <args>
 
 Since the finished app has classes with prefixes, they cannot be located using the original Java class name by default. However, if the app has a file named *prefixes.properties* in its resource bundle with the prefixes used for translation, `Class.forName(javaName)` will find the mapped class. 
 
-To add the above *prefixes.properties* to an iOS app in Xcode, open the build target's Build Phases tab, expand its Copy Bundle Resources section, and add the *prefixes.properties* file to that list.
+To add the above *prefixes.properties* to an iOS app in Xcode, open the build target's Build Phases tab, expand its Copy Bundle Resources section, and add the *prefixes.properties* file to that list. [[Resources]] has further information on how Java resource concepts map to iOS resources.
