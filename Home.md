@@ -2,10 +2,10 @@
 
 J2ObjC started out of frustration; the frustration several development teams
 had of trying to quickly iterate their web and mobile products without them
-drifting apart in functionality. Many of Google's client products are created
+drifting apart in functionality. Many of Google's client products were created
 using [GWT](https://developers.google.com/web-toolkit/) for web apps, and the
 Android API for Android mobile devices. That left iPod/iPad apps, which had to
-be either !JavaScript web apps, or handwritten in Objective-C. Although GWT
+be either JavaScript web apps, or handwritten in Objective-C. Although GWT
 and Android apps could share business logic (non-UI) code, there wasn't any
 solution for sharing that code with iOS apps.
 
@@ -50,17 +50,16 @@ applications' needs drive project requirements.
 ## We Find It Useful, Maybe You Will, Too
 
 We open-sourced J2ObjC as some internal projects were finding it solves the
-problem of sharing Java business logic with their iOS apps. The translator is
-only alpha-quality yet several teams rely on it now, and we're busily adding
+problem of sharing Java business logic with their iOS apps. Several teams
+rely on the translator now, and we're busily adding
 new functionality and fixing lots of bugs. We welcome other mobile app teams
 to give it a try, and let us know what works and what needs improving.
 
 We also find working on the project rewarding. The two hardest tasks for any
 Java translator are correctly parsing and resolving Java source, and providing
-a compliant Java runtime environment. The first is admirably handled by the
-[Eclipse JDT parser](http://www.eclipse.org/jdt/), and the runtime (and most
-importantly, its unit tests) are based on the [Apache Harmony
-project](http://harmony.apache.org/). That leaves the fun stuff for us:
-mutating abstract syntax trees and generating generally easy to debug source
+a compliant Java runtime environment. The first is handled well by the
+[Eclipse JDT parser](http://www.eclipse.org/jdt/), and the runtime (including its
+unit tests) is based on the [Android libcore library](https://android.googlesource.com/platform/libcore/). That leaves the fun stuff
+for us: mutating abstract syntax trees and generating generally easy to debug source
 output. If you have an interest in Java tools or compilers, join us! There's
 still lots to do, and we would love the help.
