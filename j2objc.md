@@ -66,12 +66,6 @@ requires more memory.</dd>
 <dt>--no-class-methods</dt>
 <dd>Don't emit class methods for static Java methods (static methods are always converted to functions)</dd>
 
-<dt>--no-final-methods-functions</dt>
-<dd>Disable generating functions for final methods.</dd>
-
-<dt>--no-hide-private-members</dt>
-<dd>Includes private fields and methods in header file.</dd>
-
 <dt>--no-package-directories</dt>
 <dd>Don't create directories for Java packages when generating files.</dd>
 
@@ -107,6 +101,11 @@ are objective-c (default) and objective-c++</dd>
 <dt>-Xbootclasspath:&lt;path&gt;</dt>
 <dd>Boot path used by translation (not the tool itself).</dd>
 
+<dt>-J&lt;flag&gt;</dt>
+<dd>Pass &lt;flag&gt; directly to Java runtime.</dd>
+</dl>
+
 ## See Also
 
-<dl><dd>[[j2objcc]]</dd></dl>
+<dl><dd>[[j2objcc]]</dd>
+<dd>[[cycle_finder]]</dd></dl>
