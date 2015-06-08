@@ -1,4 +1,4 @@
-J2ObjC supports embedding Objective-C into Java native methods, very similar to how [GWT's JSNI](https://developers.google.com/web-toolkit/doc/latest/DevGuideCodingBasicsJSNI) supports JavaScript embedding.  The main difference between J2ObjC embedding and GWT's is that J2ObjC uses `/**-[` and `]-**/` to delineate Objective-C code.  This facility is called **OCNI** (Objective-C Native Interface), to differentiate itself from GWT's JSNI.
+J2ObjC supports embedding Objective-C into Java native methods, very similar to how [GWT's JSNI](https://developers.google.com/web-toolkit/doc/latest/DevGuideCodingBasicsJSNI) supports JavaScript embedding.  The main difference between J2ObjC embedding and GWT's is that J2ObjC uses `/*-[` and `]-*/` to delineate Objective-C code.  This facility is called **OCNI** (Objective-C Native Interface), to differentiate itself from GWT's JSNI.
 
 Here's an example from the JRE emulation library's version of `java.lang.System`:
 ```java
