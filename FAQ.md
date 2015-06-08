@@ -10,7 +10,7 @@ The fastest way to come up with a command-line for j2objc is to start with javac
 
 See [[Memory Management|Memory Management]].  We continue to refine generated code to improve how memory is managed, using Xcode's leak detection and profiling tools.  We encourage projects using J2ObjC to also monitor performance and leak detection (as all iOS projects should), and to report any issues found.
 
-### How can the translated code size be reduced?  What can speed up translation? =
+### How can the translated code size be reduced?  What can speed up translation?
 
 See [[Dead Code Eliminator|Dead Code Elimination]].
 
