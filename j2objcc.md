@@ -1,7 +1,6 @@
-**j2objcc** is a convenience script to simplify compiling Objective-C or Objective-C++ files created by [[j2objc]]. It passes all options to the Objective-C compiler (clang) unchanged. It also includes the j2objc include and library paths.
+We've Moved!
+------------
 
-    j2objcc [ gcc options ] file ...
+The J2ObjC wiki has moved to [j2objc.org](http://j2objc.org/docs/).
 
-## See Also
-
-[[j2objc]]
+Please find this page in its new home:  http://j2objc.org/docs/j2objcc.html

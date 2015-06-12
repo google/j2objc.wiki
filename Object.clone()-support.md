@@ -1,5 +1,6 @@
-The Foundation framework has a `NSCopying` protocol that is similar to `Object.clone()`, but different enough to be incompatible.  It's a useful protocol that used widely, however, so `Cloneable` classes should implement it.
+We've Moved!
+------------
 
-The solution was to add `clone()` to `NSObject` [[using a category|Core-Objective-C-Class-Extensions]], which does the same shallow copy that `Object.clone()` does.  The `Cloneable` interface is mapped to `NSCopying`, and a `copyWithZone:` method is added to `Cloneable` classes that calls the class's `clone()` method.
+The J2ObjC wiki has moved to [j2objc.org](http://j2objc.org/docs/).
 
-One issue with this solution is that because properties are used for instance variables, there is a memory leak when a `clone()` method updates any fields after calling `super.clone()`.  The solution is to have the statement generator modify assignment expressions in a `clone()` method to directly set its fields.
+Please find this page in its new home:  http://j2objc.org/docs/Object.clone()-support.html

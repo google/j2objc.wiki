@@ -1,10 +1,6 @@
-#### com.google.j2objc.annotations
-## Annotation Type Weak
+We've Moved!
+------------
 
-````
-@Target(value={FIELD,LOCAL_VARIABLE})
-@Retention(value=CLASS)
-public @interface Weak
-````
+The J2ObjC wiki has moved to [j2objc.org](http://j2objc.org/docs/).
 
-Annotation that indicates a variable has a weak relationship to its owner.
+Please find this page in its new home:  http://j2objc.org/docs/Weak.html

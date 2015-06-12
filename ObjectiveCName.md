@@ -1,13 +1,6 @@
-#### com.google.j2objc.annotations
-## Annotation Type ObjectiveCName
-````
-@Target({ ElementType.TYPE, ElementType.METHOD, ElementType.CONSTRUCTOR })
-@Retention(RetentionPolicy.CLASS)
-public @interface ObjectiveCName {
+We've Moved!
+------------
 
-  /**
-   * The Objective-C name to use.
-   */
-  public String value();
-````
-Annotation that specifies what the Objective-C class, protocol, method or constructor name should be when translated.
+The J2ObjC wiki has moved to [j2objc.org](http://j2objc.org/docs/).
+
+Please find this page in its new home:  http://j2objc.org/docs/ObjectiveCName.html

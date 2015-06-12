@@ -1,10 +1,6 @@
-#### com.google.j2objc.annotations
-## Annotation Type WeakOuter
+We've Moved!
+------------
 
-````
-@Target(value=TYPE)
-@Retention(value=SOURCE)
-public @interface WeakOuter
-````
+The J2ObjC wiki has moved to [j2objc.org](http://j2objc.org/docs/).
 
-Annotation that indicates an inner class has a weak relationship to its owning class.
+Please find this page in its new home:  http://j2objc.org/docs/WeakOuter.html

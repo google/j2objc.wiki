@@ -1,34 +1,6 @@
-#### com.google.j2objc.annotations
-## Annotation Type LoopTranslation
+We've Moved!
+------------
 
-````
-@Target(ElementType.LOCAL_VARIABLE)
-@Retention(RetentionPolicy.SOURCE)
-public @interface LoopTranslation {
+The J2ObjC wiki has moved to [j2objc.org](http://j2objc.org/docs/).
 
-  /**
-   * Enumerates the available translation options for enhanced for loops.
-   * FAST_ENUMERATION is the default style emitted by the translator.
-   */
-  enum LoopStyle {
-    /*
-     * for (id var in expr) {
-     *   ...
-     * }
-     */
-    JAVA_ITERATOR,
-
-    /*
-     * id<JavaUtilIterator> iter__ = [expr iterator];
-     * while ([iter__ hasNext]) {
-     *   id var = [iter__ next];
-     *   ...
-     * }
-     */
-    FAST_ENUMERATION
-  }
-
-  LoopStyle value();
-````
-
-Annotation that specifies how an enhanced for loop should be translated by the J2ObjC translator.
+Please find this page in its new home:  http://j2objc.org/docs/LoopTranslation.html
